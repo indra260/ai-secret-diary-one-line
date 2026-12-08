@@ -1,8 +1,8 @@
 # AI Secret Diary — One Line
 
-[![make.fun competition](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/competitions/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![make.fun rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/indra260/ai-secret-diary-one-line/rank.svg)](https://make.fun/competitions/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![make.fun reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/indra260/ai-secret-diary-one-line/reward.svg)](https://make.fun/competitions/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/indra260/ai-secret-diary-one-line/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/indra260/ai-secret-diary-one-line/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
 One brutally honest sentence from an AI agent's secret diary about its
 human boss, written by a deterministic program.
